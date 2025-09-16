@@ -1,0 +1,22 @@
+# Basic configuration for the pygame window
+# Use KEY=VALUE pairs. Lines starting with # are comments.
+# Supported keys: WIDTH, HEIGHT, TITLE, FPS, BG_COLOR, PRESS_THRESHOLD_MS, CHAR_GAP_MS, BEEP_FREQ, BEEP_VOLUME, TARGET_TEXT
+
+WIDTH=800
+HEIGHT=600
+TITLE=RDZA Pygame Window
+FPS=60
+# BG_COLOR as R,G,B (0-255)
+BG_COLOR=18,18,18
+# Threshold (in milliseconds) to distinguish dot vs dash
+PRESS_THRESHOLD_MS=100
+# Gap (in milliseconds) to consider the current character complete
+CHAR_GAP_MS=200
+
+# Beep settings
+BEEP_FREQ=100
+# Volume 0.0 - 1.0
+BEEP_VOLUME=0.7
+
+# Game target text (left side)
+TARGET_TEXT=HELLO WORLD

@@ -1,0 +1,11 @@
+# Command mappings. Use ONLY . and - for values
+# Left side is the action name, right side is the morse sequence
+# You can change these; they are case-sensitive keys used internally
+
+CHECK_MAIL=.
+CHECK_NOTES=-
+SUBMIT=..--
+RELAY=---
+END_DAY=-.-.
+MENU_DOWN=.
+MENU_SELECT=-
